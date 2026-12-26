@@ -7,88 +7,99 @@ import Magnetic from '@/components/Magnetic';
 
 /* ── Data ─────────────────────────────────────────────────────────────────── */
 const BIO =
-  'Full-Stack & AI Engineer shipping production-grade agentic systems end-to-end — RAG pipelines, multi-agent orchestration, and knowledge graphs, from architecture through deployment. M.S. Computer Science at Illinois Institute of Technology, with experience across Zoho Corporation and NeuralSeek: from securing MDM infrastructure for 10,000+ devices to engineering RAG agents whose every answer traces back to a verifiable source.';
+  'I’m a full-stack developer based in Chicago with an M.S. in Computer Science from Illinois Institute of Technology. I contribute to Greenstand’s open-source Treetracker infrastructure. At NeuralSeek, I built tools to trace AI answers back to their sources. At Zoho, I fixed production issues in the software that managed more than 10,000 Apple devices.';
 
 const EXPERIENCE = [
+  {
+    role: 'Open-Source Software Contributor',
+    company: 'Greenstand',
+    location: 'Remote',
+    period: 'Nov ’26–Now',
+    desc: 'Hardened RabbitMQ and Keycloak deployments for Treetracker, fixed DigitalOcean kubeconfig setup, and improved deployment tag comparisons. Built a read-only Kubernetes memory audit, tested it locally, and documented Airflow log troubleshooting and GitHub Actions workflows.',
+  },
   {
     role: 'AI Agent Developer Intern',
     company: 'NeuralSeek',
     location: 'Miami, FL — Remote',
-    period: 'Oct — Nov 2025',
-    desc: 'Built a Retrieval-Augmented Generation agent with automated data-lineage tracking, so every generated answer traced back to a verifiable source citation. Hardened it with prompt-level guardrails against unsafe and low-confidence responses, meeting the team\u2019s bar for production deployment.',
+    period: 'Oct–Nov ’25',
+    desc: 'Connected document retrieval to agent responses in NeuralSeek’s RAG workflows. Automated source citations so users could verify answers, and added prompt guardrails for unsafe or low-confidence responses.',
   },
   {
     role: 'Member Technical Staff',
     company: 'Zoho Corporation',
     location: 'Chennai, India',
-    period: 'Jun — Jul 2023',
-    desc: 'Diagnosed and shipped fixes for high-severity production issues affecting a fleet of 10,000+ Apple devices, improving system stability. Owned REST API contracts consumed by front-end teams, resolving integration issues end-to-end.',
+    period: 'Jun–Jul ’23',
+    desc: 'Traced mobile device management (MDM) failures across REST handlers, service logic, and PostgreSQL. Shipped fixes that cut recurring backend failures by 20% across 10,000+ devices. Aligned API requests and responses with frontend requirements.',
   },
   {
     role: 'Project Trainee',
     company: 'Zoho Corporation',
     location: 'Chennai, India',
-    period: 'Aug 2022 — May 2023',
-    desc: 'Found and closed security gaps in the MDM system that let users bypass device restrictions, cutting policy-violation cases by ~10%. Wrote feature documentation adopted as onboarding material for new developers.',
+    period: '08/22–05/23',
+    desc: 'Fixed gaps in Apple MDM policy enforcement that let users bypass device restrictions, reducing violations by about 10%. Integrated new features with existing REST endpoints and documented API workflows for incoming developers.',
   },
   {
     role: 'Summer Intern',
     company: 'Zoho Corporation',
     location: 'Chennai, India',
-    period: 'May — Jun 2022',
-    desc: 'Delivered backend features across multiple languages and frameworks, with code reviewed and merged into production codebases under senior engineer mentorship.',
+    period: 'May–Jun ’22',
+    desc: 'Built REST endpoints for device management that reduced manual processing by 15%. Integrated them with existing backend services and addressed code review feedback before the changes went into production.',
   },
 ];
 
 const EDUCATION = [
   {
-    school: 'Illinois Institute of Technology',
+    school: 'Illinois Institute of Technology · Chicago, IL',
     degree: 'M.S. Computer Science',
-    period: '2024 — 2026',
+    period: 'Aug 2024–May 2026',
     gpa: '3.50',
   },
   {
-    school: 'Sri Eshwar College of Engineering',
+    school: 'Sri Eshwar College of Engineering · Coimbatore, India',
     degree: 'B.E. Computer Science',
-    period: '2019 — 2023',
+    period: 'May 2019–Apr 2023',
     gpa: '3.66',
   },
 ];
 
 const ACHIEVEMENTS = [
   { title: 'Interizon Hackathon',     award: 'Winner',     date: 'Jan 2023'  },
-  { title: 'Freshathon Project Expo', award: 'Jury Panel', date: 'June 2024' },
+  { title: 'Freshathon Project Expo', award: 'Jury',       date: 'June 2024' },
 ];
 
 const SKILLS = [
   {
+    cat: 'AI Agents',
+    skills: ['LangGraph', 'LangChain', 'RAG', 'Model Context Protocol (MCP)', 'LLM APIs', 'Prompt Engineering'],
+  },
+  {
+    cat: 'Full-Stack & Backend',
+    skills: ['React.js', 'Next.js', 'Node.js', 'FastAPI', 'Spring Boot', 'Spring', 'Jersey (JAX-RS)', 'Java Servlets', 'RESTful APIs', 'Microservices Architecture', 'System Design', 'API Gateway Integration', 'GraphQL', 'gRPC', 'WebSockets'],
+  },
+  {
     cat: 'Languages',
-    skills: ['Python', 'Java', 'TypeScript', 'JavaScript (ES6+)', 'Go (Golang)', 'Kotlin', 'C++', 'Rust', 'SQL'],
-  },
-  {
-    cat: 'AI & Agentic Systems',
-    skills: ['LangGraph', 'LangChain', 'LlamaIndex', 'AutoGen', 'Model Context Protocol (MCP)', 'Multi-Agent Orchestration', 'RAG Architecture', 'Prompt Engineering', 'Vector Embeddings', 'Hugging Face', 'Fine-Tuning (LoRA)', 'LLM Evaluation & Observability (LangSmith)', 'LLM APIs (OpenAI, Anthropic Claude, Gemini, Mistral)'],
-  },
-  {
-    cat: 'Backend & Web',
-    skills: ['FastAPI', 'Node.js', 'Next.js', 'React.js', 'GraphQL', 'gRPC', 'RESTful APIs', 'WebSockets', 'Microservices Architecture', 'System Design', 'PDF Parsing'],
+    skills: ['TypeScript', 'JavaScript (ES6+)', 'Python', 'Java', 'SQL', 'Kotlin', 'Go', 'C++', 'Rust', 'Bash'],
   },
   {
     cat: 'Databases & Search',
-    skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'ElasticSearch', 'Qdrant', 'Pinecone (Vector Search)', 'Neo4j (Graph Database)'],
+    skills: ['PostgreSQL', 'MySQL', 'Redis', 'MongoDB', 'Elasticsearch', 'Neo4j', 'Qdrant', 'Pinecone'],
   },
   {
     cat: 'Cloud & DevOps',
-    skills: ['AWS', 'Docker', 'Kubernetes', 'Terraform (IaC)', 'Apache Kafka', 'MLOps', 'GitHub Actions', 'CI/CD', 'Linux'],
+    skills: ['AWS', 'Docker', 'Kubernetes', 'Terraform', 'Apache Kafka', 'Event-Driven Architecture', 'GitHub Actions', 'CI/CD', 'Linux'],
   },
   {
-    cat: 'Engineering Practices',
-    skills: ['Agile/Scrum', 'Code Reviews', 'Unit & E2E Testing (Playwright)', 'Debugging & Performance Troubleshooting'],
+    cat: 'Practices',
+    skills: ['Agile/Scrum', 'Code Reviews', 'Unit & E2E Testing (Playwright)', 'Debugging & Performance Troubleshooting', 'POS Integration & Terminal Testing', 'Secure Payment Environments'],
+  },
+  {
+    cat: 'Spoken Languages',
+    skills: ['English (Fluent)', 'Tamil (Native)'],
   },
 ];
 
 const RESUME_URL =
-  'https://drive.google.com/file/d/1KCkhjmh1rAO-th2CxP3jQnzjNagiJWHS/view?usp=sharing';
+  'https://drive.google.com/file/d/1PQ2Ohucaexg-3FhyXDw3yfpiEB9OHUMr/view?usp=drive_link';
 
 /* ── Scroll-scrubbed word reveal ──────────────────────────────────────────── */
 const ScrubWord = ({
@@ -245,7 +256,7 @@ const Arsenal = () => {
       <FadeUp className="flex items-baseline justify-between mb-8">
         <h3 className="label-mono !text-ink">Technical arsenal</h3>
         <span className="label-mono hidden sm:block">
-          ({SKILLS.reduce((n, g) => n + g.skills.length, 0)} tools — keep scrolling)
+          ({SKILLS.reduce((n, g) => n + g.skills.length, 0)} skills — keep scrolling)
         </span>
       </FadeUp>
 

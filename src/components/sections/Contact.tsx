@@ -93,7 +93,7 @@ const ContactCard = ({ time }: { time: string }) => {
           <p className="display text-ink mb-1.5 text-[min(5vw,2rem)] lg:text-[clamp(1.45rem,2.2vw,2rem)]">
             Sriram Ravichandran
           </p>
-          <p className="label-mono mb-10 md:mb-14">Full-stack &amp; backend engineer</p>
+          <p className="label-mono mb-10 md:mb-14">Full-stack &amp; AI developer</p>
 
           {/* Email CTA — the card's centerpiece */}
           <a

@@ -19,8 +19,8 @@ const Index = () => {
   const [booted, setBooted] = useState(false);
   useSmoothScroll();
 
-  const siteTitle       = 'Sriram Ravichandran | Full-Stack & AI Engineer';
-  const siteDescription = 'Sriram Ravichandran — Full-Stack & AI Engineer in Chicago, building agentic systems end-to-end: RAG pipelines, multi-agent orchestration, knowledge graphs.';
+  const siteTitle       = 'Sriram Ravichandran | Full-Stack Developer';
+  const siteDescription = 'Sriram Ravichandran is a Chicago-based full-stack developer who builds AI agents, RAG workflows, web applications, and scalable REST APIs.';
   const siteUrl         = 'https://sriramravichandran.in';
   const siteImage       = 'https://sriramravichandran.in/og-image.png';
 
@@ -33,7 +33,9 @@ const Index = () => {
       'https://github.com/sriram-ravichandran',
       'https://linkedin.com/in/sriram-ravichandran',
     ],
-    jobTitle: 'Full-Stack & AI Engineer',
+    jobTitle: 'Full-Stack Developer',
+    description: siteDescription,
+    affiliation: { '@type': 'Organization', name: 'Greenstand' },
     alumniOf: [
       { '@type': 'CollegeOrUniversity', name: 'Illinois Institute of Technology' },
       { '@type': 'CollegeOrUniversity', name: 'Sri Eshwar College of Engineering' },

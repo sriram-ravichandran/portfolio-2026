@@ -10,10 +10,10 @@ import { Chars, MaskLine, EASE_OUT } from '@/lib/anim';
 import Marquee from '@/components/Marquee';
 
 const KEYWORDS = [
-  'Agentic AI',
+  'AI Agent Development',
   'RAG Pipelines',
   'Knowledge Graphs',
-  'Multi-Agent Orchestration',
+  'REST APIs',
   'Scalable Systems',
   'M.S. CS — Illinois Tech',
 ];
@@ -136,7 +136,7 @@ const Hero = ({ booted }: { booted: boolean }) => {
               <span className="serif-accent text-signal" style={{ fontSize: '1.2em' }}>&amp;</span>{' '}
               AI{' '}
               <span className="serif-accent text-signal" style={{ fontSize: '1.12em' }}>
-                engineer
+                developer
               </span>
             </p>
           </MaskLine>
@@ -147,8 +147,8 @@ const Hero = ({ booted }: { booted: boolean }) => {
             animate={booted ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.9, ease: EASE_OUT, delay: 1.25 }}
           >
-            I ship production-grade agentic systems end-to-end — RAG pipelines,
-            multi-agent orchestration, and the infrastructure under them.
+            I build web apps and REST APIs. My AI agents use retrieval-augmented
+            generation (RAG) to answer questions and cite their sources.
           </motion.p>
 
           <motion.div
