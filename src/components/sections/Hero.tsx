@@ -147,8 +147,8 @@ const Hero = ({ booted }: { booted: boolean }) => {
             animate={booted ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.9, ease: EASE_OUT, delay: 1.25 }}
           >
-            I build web apps and REST APIs. My AI agents use retrieval-augmented
-            generation (RAG) to answer questions and cite their sources.
+            I build full-stack applications, intelligent AI agents, and scalable
+            backend systems that solve real-world problems.
           </motion.p>
 
           <motion.div
